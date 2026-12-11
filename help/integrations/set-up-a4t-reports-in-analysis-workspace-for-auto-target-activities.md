@@ -69,7 +69,7 @@ Este tutorial aborda as modificações recomendadas para analisar atividades de 
 Para criar um A4T para o relatório de [!UICONTROL Direcionamento automático], comece com o painel **[!UICONTROL Analytics for Target]** em [!DNL Analysis Workspace], como mostrado abaixo, ou comece com uma tabela de forma livre. Faça as seguintes seleções:
 
 1. **[!UICONTROL Experiência de Controle]**: você pode escolher qualquer experiência; no entanto, substituirá essa opção mais tarde. Observe que para atividades de [!UICONTROL Direcionamento automático], a experiência de controle é realmente uma estratégia de controle, que pode ser a) Enviar aleatoriamente entre todas as experiências ou b) Enviar uma única experiência (essa escolha é feita no momento da criação da atividade em [!DNL Adobe Target]). Mesmo que você tenha optado pela opção (b), sua atividade [!UICONTROL de Direcionamento automático] designou uma experiência específica como controle. Você ainda deve seguir a abordagem descrita neste tutorial para analisar o A4T para atividades de [!UICONTROL Direcionamento automático].
-2. **[!UICONTROL Métrica De Normalização]**: Selecione [!UICONTROL Visitas].
+2. **[!UICONTROL Métrica De Normalização]**: Select [!UICONTROL Visitas].
 3. **[!UICONTROL Métricas de sucesso]**: embora seja possível selecionar qualquer métrica sobre a qual relatar, você geralmente deve exibir relatórios sobre a mesma métrica escolhida para otimização durante a criação da atividade em [!DNL Target].
 
    Configuração do painel ![[!UICONTROL Analytics for Target] para atividades de [!UICONTROL Direcionamento automático].](assets/Figure1.png)
@@ -94,7 +94,7 @@ Observe que essa substituição invalida os cálculos padrão de [!UICONTROL Aum
 
 >[!NOTE]
 >
->Atualmente, os números [!UICONTROL Elevação e Confiança] não estão disponíveis para as dimensões [!UICONTROL Controle versus Direcionado] dos relatórios A4T para [!UICONTROL Direcionamento automático]. Até que o suporte seja adicionado, o [!UICONTROL Aumento e Confiança] podem ser calculados manualmente baixando a [calculadora de confiança](https://experienceleague.adobe.com/docs/target/assets/complete_confidence_calculator.xlsx?lang=pt-BR).
+>Atualmente, os números [!UICONTROL Elevação e Confiança] não estão disponíveis para as dimensões [!UICONTROL Controle versus Direcionado] dos relatórios A4T para [!UICONTROL Direcionamento automático]. Até que o suporte seja adicionado, o [!UICONTROL Aumento e Confiança] podem ser calculados manualmente baixando a [calculadora de confiança](https://experienceleague.adobe.com/docs/target/assets/complete_confidence_calculator.xlsx).
 
 ## Adicionar detalhamentos de métricas no nível de experiência
 
@@ -143,7 +143,7 @@ Se você preferir relatar as visitas em que o usuário realmente interagiu com a
 
 **Para criar o segmento:**
 
-1. Selecione a opção **[!UICONTROL Componentes > Criar segmento]** na barra de ferramentas [!DNL Analysis Workspace].
+1. Select a opção **[!UICONTROL Componentes > Criar segmento]** na barra de ferramentas [!DNL Analysis Workspace].
 2. Especifique um **[!UICONTROL Título]** para o seu segmento. No exemplo mostrado abaixo, o segmento é denominado [!DNL "Hit with specific Auto-Target activity"].
 3. Arraste a dimensão **[!UICONTROL Atividades do Target]** para a seção **[!UICONTROL Definição]** do segmento.
 4. Use o operador **[!UICONTROL igual]**.
@@ -193,12 +193,12 @@ Para exibir métricas de meta que tenham a mesma metodologia de atribuição usa
    ![gearicon.png](assets/gearicon.png)
 
 1. No menu resultante, role até **[!UICONTROL Configurações de dados]**.
-1. Selecione **[!UICONTROL Usar modelo de atribuição não padrão]** (se ainda não estiver selecionado).
+1. Select **[!UICONTROL Usar modelo de atribuição não padrão]** (se ainda não estiver selecionado).
 
    ![non-defaultattributionmodel.png](assets/non-defaultattributionmodel.png)
 
 1. Clique em **[!UICONTROL Editar]**.
-1. Selecione **[!UICONTROL Modelo]**: **[!UICONTROL Participação]** e **[!UICONTROL Janela de pesquisa]**: **[!UICONTROL Visita]**.
+1. Select **[!UICONTROL Modelo]**: **[!UICONTROL Participação]** e **[!UICONTROL Janela de pesquisa]**: **[!UICONTROL Visita]**.
 
    ![ParticipaçãoPorVisita.png](assets/ParticipationbyVisit.png)
 
@@ -246,12 +246,12 @@ Com as modificações na [!UICONTROL Visita] e nas métricas de meta nas seçõe
 
 Faça isso criando uma [!UICONTROL Métrica calculada] usando estas etapas:
 
-1. Selecione a opção **[!UICONTROL Componentes > Criar métrica]** na barra de ferramentas [!DNL Analysis Workspace].
+1. Select a opção **[!UICONTROL Componentes > Criar métrica]** na barra de ferramentas [!DNL Analysis Workspace].
 1. Especifique um **[!UICONTROL Título]** para sua métrica. Por exemplo, &quot;Taxa de conversão corrigida de visita para a Atividade XXX&quot;.
-1. Selecione **[!UICONTROL Formato]** = Porcentagem e **[!UICONTROL Casas decimais]** = 2.
+1. Select **[!UICONTROL Formato]** = Porcentagem e **[!UICONTROL Casas decimais]** = 2.
 1. Arraste a métrica de meta relevante para sua atividade (por exemplo, [!UICONTROL Conversões de atividade]) para a definição e use o ícone de engrenagem nesta métrica de meta para ajustar o modelo de atribuição para (Participação|Visita), conforme descrito anteriormente.
-1. Selecione **[!UICONTROL Adicionar > Contêiner]** no canto superior direito da seção **[!UICONTROL Definição]**.
-1. Selecione o operador de divisão () entre os dois contêineres.
+1. Select **[!UICONTROL Adicionar > Contêiner]** no canto superior direito da seção **[!UICONTROL Definição]**.
+1. O Select exibe o operador de divisão () entre os dois contêineres.
 1. Arraste o segmento criado anteriormente - chamado &quot;Ocorrência com atividade [!UICONTROL de Direcionamento automático] específica&quot; neste tutorial para esta atividade [!DNL Auto-Target] específica.
 1. Arraste a métrica **[!UICONTROL Visitas]** para o contêiner de segmento.
 1. Clique em **[!UICONTROL Salvar]**.
